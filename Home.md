@@ -1,4 +1,4 @@
-# Welcome to the curso-git-github-geofisicando wiki!
+# Como fazer um README.md BONITÃO
 
 [Link do texto original](https://raullesteves.medium.com/github-como-fazer-um-readme-md-bonit%C3%A3o-c85c8f154f8)
 
