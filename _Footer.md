@@ -1,0 +1,1 @@
+&copy; 2022, Rodolfo Dirack. Todos os direitos reservados.
