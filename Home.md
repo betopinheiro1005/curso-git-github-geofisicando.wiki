@@ -10,5 +10,3 @@ Ok, é bacana sabermos que o README.md tendo a extensão .md é um arquivo markd
 ## Sintaxe com seu equivalente em HTML (caso haja):
 
 ![Header](https://github.com/betopinheiro1005/curso-git-github-geofisicando/blob/main/header.png)
-
-&copy; 2018, Rodolfo Dirack. Todos os direitos reservados.
