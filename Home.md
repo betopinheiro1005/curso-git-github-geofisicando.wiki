@@ -7,4 +7,8 @@ Falaremos um pouco sobre markdown e focaremos em formatação, imagens, GIFs, li
 
 Ok, é bacana sabermos que o README.md tendo a extensão .md é um arquivo markdown, e o que é isso? Uma linguagem de marcação, assim como HTML e serve basicamente para estilizarmos texto na web. Falando no HTML algumas tags também funcionam, veremos adiante.
 
+## Sintaxe com seu equivalente em HTML (caso haja):
+
+### Header (equivalente aos <h1><h2><h3>)
+
 ![Header](https://github.com/betopinheiro1005/curso-git-github-geofisicando/blob/main/header.png)
